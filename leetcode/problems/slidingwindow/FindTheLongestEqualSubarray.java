@@ -1,6 +1,6 @@
 import java.util.Arrays;
 import java.util.List;
-
+// Problem no-2831
 class Solution {
     public int longestEqualSubarray(List<Integer> nums, int k) {
         int l = 0, r = 0;
